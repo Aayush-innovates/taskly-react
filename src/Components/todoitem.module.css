@@ -1,0 +1,45 @@
+.item {
+  width: 100%;
+  max-width: 400px; /* Controls how wide the card can get */
+  padding: 16px;
+  margin: 12px auto;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.itemName {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 24px;
+  font-weight: bold;
+  color: #000000;
+  font-family: monospace;
+}
+
+.deleteButton {
+  background-color: #ff5c5c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.deleteButton:hover {
+  background-color: #e04a4a;
+}
+
+.line {
+  margin-top: 12px;
+  height: 1px;
+  border: none;
+  background-color: #ddd;
+}
+.completed {
+  text-decoration: line-through;
+}
